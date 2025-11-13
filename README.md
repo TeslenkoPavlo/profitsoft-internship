@@ -12,4 +12,5 @@
 
 **Як завантажити (клонувати) лише цю гілку:**
 ```bash
-git clone -b json-statistics-parser --single-branch [https://github.com/TeslenkoPavlo/profitsoft-internship.git](https://github.com/TeslenkoPavlo/profitsoft-internship.git)
+git clone -b json-statistics-parser --single-branch https://github.com/TeslenkoPavlo/profitsoft-internship.git
+```
