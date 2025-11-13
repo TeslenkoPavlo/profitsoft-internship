@@ -44,6 +44,25 @@
   }
 ]
 ```
+
+### Приклад вихідного XML (`statistics_by_category.xml`)
+
+Для наведеного вище JSON-файлу, якщо запустити аналіз по атрибуту `category`, результат буде таким:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<statistics>
+    <item>
+        <value>Electronics</value>
+        <count>2</count>
+    </item>
+    <item>
+        <value>Furniture</value>
+        <count>1</count>
+    </item>
+</statistics>
+```
+
 ## 3. Експерименти з кількістю потоків
 
 Тестування проводилося на 5 файлах, 100,000 записів у кожному (загалом 500,000 записів).
