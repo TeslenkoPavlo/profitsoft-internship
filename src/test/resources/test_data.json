@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Laptop",
+    "price": 1200.0,
+    "category": { "name": "Electronics" },
+    "tags": "tech, office, work",
+    "release_year": 2023
+  },
+  {
+    "name": "Coffee Mug",
+    "price": 15.0,
+    "category": { "name": "Kitchen" },
+    "tags": "home, gift",
+    "release_year": 2022
+  },
+  {
+    "name": "Smartphone",
+    "price": 800.0,
+    "category": { "name": "Electronics" },
+    "tags": "tech, mobile",
+    "release_year": 2023
+  },
+  {
+    "name": "Desk Chair",
+    "price": 150.0,
+    "category": { "name": "Furniture" },
+    "tags": "office, home",
+    "release_year": 2022
+  },
+  {
+    "name": "Headphones",
+    "price": 200.0,
+    "category": { "name": "Electronics" },
+    "tags": "tech, audio",
+    "release_year": 2023
+  }
+]
